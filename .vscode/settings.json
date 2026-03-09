@@ -1,0 +1,6 @@
+{
+  // Doesn't seem to work:
+  // "typescript.native-preview.tsdk": "client/node_modules/@typescript/native-preview",
+  // "typescript.native-preview.tsdk": "client/node_modules/@typescript/native-preview/bin/tsgo.js",
+  "js/ts.experimental.useTsgo": true
+}
